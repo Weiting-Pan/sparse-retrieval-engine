@@ -1,2 +1,2 @@
-jupyter>=1.0
+jupyterlab
 scikit-learn>=1.3
